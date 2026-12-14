@@ -1,0 +1,789 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T16:03:00.302292+00:00",
+  "total_articles": 110,
+  "categories": {
+    "India Macro & Policy": [
+      {
+        "title": "Settlement Order in the matter of Axis Securities Limited",
+        "summary": "Settlement Order in the matter of Axis Securities Limited",
+        "source": "SEBI",
+        "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+        "published": "14 Dec, 2026 +0530"
+      },
+      {
+        "title": "Appeal No. 7186 of 2026 filed by Keshav",
+        "summary": "Appeal No. 7186 of 2026 filed by Keshav",
+        "source": "SEBI",
+        "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+        "published": "14 Dec, 2026 +0530"
+      },
+      {
+        "title": "Appeal No. 7185 of 2026 filed by Radheshyam Kusawaha",
+        "summary": "Appeal No. 7185 of 2026 filed by Radheshyam Kusawaha",
+        "source": "SEBI",
+        "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
+        "published": "14 Dec, 2026 +0530"
+      },
+      {
+        "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
+        "summary": "Settlement Order in the matter of PL Capital Markets Private Limited",
+        "source": "SEBI",
+        "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
+        "published": "14 Dec, 2026 +0530"
+      },
+      {
+        "title": "Final Order in respect of Oro Financial Consultants Private Limited",
+        "summary": "Final Order in respect of Oro Financial Consultants Private Limited",
+        "source": "SEBI",
+        "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
+        "published": "11 Dec, 2026 +0530"
+      }
+    ],
+    "India Markets & Corporate": [
+      {
+        "title": "Why Microsoft outage hit nearly 300 IndiGo flights",
+        "summary": "Why Microsoft outage hit nearly 300 IndiGo flights",
+        "source": "Economic Times",
+        "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms",
+        "published": "Mon, 14 Dec 2026 14:06:44 +0530"
+      },
+      {
+        "title": "Trump's 6-figure H-1B fee may kill the great visa rush",
+        "summary": "Trump's 6-figure H-1B fee may kill the great visa rush",
+        "source": "Economic Times",
+        "link": "https://economictimes.indiatimes.com/nri/work/trumps-proposed-six-figure-h-1b-fee-end-americas-decades-long-scramble-for-work-visas/articleshow/136719733.cms",
+        "published": "Mon, 14 Dec 2026 14:15:08 +0530"
+      },
+      {
+        "title": "DMart rice flour found unsafe over pesticide residue",
+        "summary": "DMart rice flour found unsafe over pesticide residue",
+        "source": "Economic Times",
+        "link": "https://economictimes.indiatimes.com/industry/cons-products/food/dmart-rice-flour-found-unsafe-over-pesticide-residue-fssai-approves-prosecution/articleshow/136733400.cms",
+        "published": "Mon, 14 Dec 2026 21:06:01 +0530"
+      },
+      {
+        "title": "Bitcoin's market cap falls below $1 trillion",
+        "summary": "Bitcoin's market cap falls below $1 trillion",
+        "source": "Economic Times",
+        "link": "https://economictimes.indiatimes.com/world/business/bitcoin-market-cap-crashes-below-1-trillion-why-peter-schiff-warns-btc-usd-holders-of-record-losses-in-2026/articleshow/136731975.cms",
+        "published": "Mon, 14 Dec 2026 20:52:26 +0530"
+      },
+      {
+        "title": "Fed hikes rates: Why this week matters for you",
+        "summary": "Fed hikes rates: Why this week matters for you",
+        "source": "Economic Times",
+        "link": "https://economictimes.indiatimes.com/world/us/the-fed-just-raised-rates-instead-of-cutting-them-why-this-weeks-retail-sales-and-wholesale-inflation-data-matter-more-for-your-money/articleshow/136729498.cms",
+        "published": "Mon, 14 Dec 2026 19:17:14 +0530"
+      },
+      {
+        "title": "Mumbai University’s new anti-paper leak system: What is it and how will it prevent exam fraud? All you need to know",
+        "summary": "Mumbai University is changing how it prepares exam papers to prevent leaks. Under its new system, questions will be randomly picked from a large question bank and papers generated shortly before exams. The system has already been tested for MCA courses.",
+        "source": "Mint",
+        "link": "https://www.livemint.com/news/india/mumbai-university-s-new-anti-paper-leak-system-what-is-it-and-how-will-it-prevent-exam-fraud-all-you-need-to-know-11797259192038.html",
+        "published": "Mon, 14 Dec 2026 20:37:42 +0530"
+      },
+      {
+        "title": "55,000 H-1B visa slots may go empty every year under Trump’s  ₹95-lakh fee plan. What it means for Indian applicants",
+        "summary": "Trump’s proposed $103,265 ( ₹95.4 lakh) H-1B fee could leave 55,000 US visa slots unused annually, reducing new petitions to 30,270 from the annual cap of 85,000, according to NFAP. The proposal comes amid tighter wage requirements, with the US also revising wage benchmarks for foreign workers.",
+        "source": "Mint",
+        "link": "https://www.livemint.com/news/world/55000-h-1b-visa-slots-may-go-empty-every-year-under-trump-s-95-lakh-fee-plan-what-it-means-for-indian-applicants-11797256988274.html",
+        "published": "Mon, 14 Dec 2026 20:31:30 +0530"
+      },
+      {
+        "title": "Army honours Agniveer Ritik for adding a Wi-Fi-controlled weapon system to its robotic mule",
+        "summary": "Robotic mules are primarily used to transport supplies and equipment across difficult terrain, reducing the physical burden on soldiers.",
+        "source": "Mint",
+        "link": "https://www.livemint.com/news/army-honours-agniveer-ritik-for-adding-a-wi-fi-controlled-weapon-system-to-its-robotic-mule-11797255734860.html",
+        "published": "Mon, 14 Dec 2026 19:38:25 +0530"
+      },
+      {
+        "title": "Noida man sells old Hyundai Santro to Cars24 for  ₹30,063 but gets no scrapping certificate: What consumer court did",
+        "summary": "A Noida man sold his 15-year-old Hyundai Santro to Cars24 for  ₹30,063 but did not receive the promised scrapping certificate. The district consumer commission has now ordered the company to issue the documents within 30 days and pay  ₹2,000.",
+        "source": "Mint",
+        "link": "https://www.livemint.com/news/trends/noida-man-sells-old-hyundai-santro-to-cars24-for-30-063-but-gets-no-scrapping-certificate-what-consumer-court-did-11797254315384.html",
+        "published": "Mon, 14 Dec 2026 19:18:40 +0530"
+      },
+      {
+        "title": "‘Fix a bribe rate’: Gurgaon entrepreneur flags alleged graft in passport police verification, sparks online debate",
+        "summary": "A Gurgaon-based entrepreneur has sparked debate over alleged bribes during passport police verification, claiming applicants pay unofficial amounts out of fear of adverse reports. His sarcastic suggestion that the government fix a bribe rate triggered reactions on X, with users sharing experiences",
+        "source": "Mint",
+        "link": "https://www.livemint.com/news/india/fix-a-bribe-rate-gurgaon-entrepreneur-flags-alleged-graft-in-passport-police-verification-sparks-online-debate-11797251652838.html",
+        "published": "Mon, 14 Dec 2026 18:50:34 +0530"
+      },
+      {
+        "title": "Rs 1 Crore Relief For Anushka Sharma? Tribunal Allows Luxury Car Expenses, Italy Credit Under Review",
+        "summary": "File image of Anushka Sharma",
+        "source": "NDTV Profit",
+        "link": "https://www.ndtvprofit.com/business/rs-1-crore-relief-for-anushka-sharma-tribunal-allows-luxury-car-expenses-italy-credit-under-review-12462747#publisher=newsstand",
+        "published": "Mon, 14 Dec 2026 19:11:18 +0530"
+      },
+      {
+        "title": "Ramayana Box Office Collection Day 40: Nitesh Tiwari Film Maintains Hold In Week 6",
+        "summary": "Ramayana released on November 5, 2026.",
+        "source": "NDTV Profit",
+        "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-40-ranbir-kapoor-starrer-holds-attention-in-week-6-12462744#publisher=newsstand",
+        "published": "Mon, 14 Dec 2026 19:09:33 +0530"
+      },
+      {
+        "title": "Diljit Dosanjh Fans Face 11-Month Wait As Abu Dhabi New Year's Eve Concert Gets Postponed; Here's Why",
+        "summary": "Diljit Dosanjh's New Year's Eve concert at Etihad Live on Yas Island, set for December 31, 2026, has been pushed to November 27, 2027.",
+        "source": "NDTV Profit",
+        "link": "https://www.ndtvprofit.com/entertainment/diljit-dosanjh-fans-face-11-month-wait-as-abu-dhabi-new-years-eve-concert-gets-postponed-heres-why-12462740#publisher=newsstand",
+        "published": "Mon, 14 Dec 2026 19:09:23 +0530"
+      },
+      {
+        "title": "Could Your Mutual Fund Distributor Soon Sell Insurance And Pension Plans Too? Here's What AMFI, SEBI Say",
+        "summary": "SEBI does not foresee significant hurdles to allowing composite distribution models.",
+        "source": "NDTV Profit",
+        "link": "https://www.ndtvprofit.com/markets/could-your-mutual-fund-distributor-soon-sell-insurance-and-pension-plans-too-heres-what-amfi-sebi-say-12462653#publisher=newsstand",
+        "published": "Mon, 14 Dec 2026 19:07:01 +0530"
+      },
+      {
+        "title": "Gurgaon Restaurant Levies Rs 289 Service Charge, Gets Slapped With Rs 20,000 Fine",
+        "summary": "Zazu Café was fined Rs 20,000 for automatically adding service charges to customer bills.",
+        "source": "NDTV Profit",
+        "link": "https://www.ndtvprofit.com/business/gurgaon-restaurant-levies-rs-289-service-charge-gets-slapped-with-rs-20-000-fine-12462623#publisher=newsstand",
+        "published": "Mon, 14 Dec 2026 19:02:54 +0530"
+      },
+      {
+        "title": "India expects first rare earth magnet plant to meet domestic industry demand in 3-4 years: H D Kumaraswamy",
+        "summary": "The development comes as India steps up efforts to reduce its dependence on imported rare earth permanent magnets, which are critical components used in various sectors",
+        "source": "Hindu BusinessLine",
+        "link": "https://www.thehindubusinessline.com/economy/india-expects-first-rare-earth-magnet-plant-to-meet-domestic-industry-demand-in-3-4-years-h-d-kumaraswamy/article71815014.ece",
+        "published": "Mon, 14 Dec 2026 21:14:19 +0530"
+      },
+      {
+        "title": "HSBC launches multi-currency account, eyes broking push for wealthy clients",
+        "summary": "Service from GIFT City allows transactions in nine currencies with low mark-ups; targets customers with ₹50 lakh balance",
+        "source": "Hindu BusinessLine",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/hsbc-launches-multi-currency-account-eyes-broking-push-for-wealthy-clients/article71814810.ece",
+        "published": "Mon, 14 Dec 2026 21:07:55 +0530"
+      },
+      {
+        "title": "Aspirations and discretionary spending of the youth have gone up significantly : Bata India MD & CEO Sanjay Rao",
+        "summary": "Bata India aims to double revenues by 2030, bullish on sneaker segment",
+        "source": "Hindu BusinessLine",
+        "link": "https://www.thehindubusinessline.com/companies/aspirations-and-discretionary-spending-of-the-youth-have-gone-up-significantly-bata-india-md-ceo-sanjay-rao/article71812833.ece",
+        "published": "Mon, 14 Dec 2026 21:07:10 +0530"
+      },
+      {
+        "title": "Tamil Nadu seeks expedited approvals for airports, metro and drought relief package ahead of Union Budget",
+        "summary": "The State also requested for resolution of its pending Central funds including ₹5,110 crore for Samagra Shiksha, ₹2,958 crore for Jal Jeevan, and urged expeditious approval for Hogenakkal Phase III",
+        "source": "Hindu BusinessLine",
+        "link": "https://www.thehindubusinessline.com/news/national/tamil-nadu-seeks-expedited-approvals-for-airports-metro-and-drought-relief-package-ahead-of-union-budget/article71814916.ece",
+        "published": "Mon, 14 Dec 2026 21:06:23 +0530"
+      },
+      {
+        "title": "Edelweiss to raise ₹300 crore in NCDs",
+        "summary": "The company will issue NCDs worth ₹150 crore with a green shoe option of ₹150 crore",
+        "source": "Hindu BusinessLine",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/edelweiss-to-raise-300-crore-in-ncds/article71814349.ece",
+        "published": "Mon, 14 Dec 2026 21:06:04 +0530"
+      }
+    ],
+    "India Startups & VC": [
+      {
+        "title": "Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr",
+        "summary": "Venture capital (VC) firm Nexus Venture Partners sold 53.44 Lakh shares of logistics major Delhivery for ₹253.9 Cr through a…",
+        "source": "Inc42",
+        "link": "https://inc42.com/buzz/nexus-venture-partners-sells-delhivery-shares-worth-%e2%82%b9254-cr/",
+        "published": "Mon, 14 Dec 2026 14:56:12 +0000"
+      },
+      {
+        "title": "ED Alleges FDI Violations By Tiger Global, Accel In Myntra Case",
+        "summary": "Walmart-owned fashion ecommerce platform Myntra could reportedly face a penalty of up to $535 Mn (around ₹4,800 Cr) and potential…",
+        "source": "Inc42",
+        "link": "https://inc42.com/buzz/ed-alleges-fdi-violations-by-tiger-global-accel-in-myntra-case/",
+        "published": "Mon, 14 Dec 2026 14:48:30 +0000"
+      },
+      {
+        "title": "PayU India Makes Up 71% Of Prosus’ $5.1 Bn Unlisted India Portfolio",
+        "summary": "Amsterdam-listed technology investor Prosus’ latest net asset value (NAV) statement puts the value of its unlisted Indian holdings at $5.1…",
+        "source": "Inc42",
+        "link": "https://inc42.com/buzz/payu-india-makes-up-71-of-prosus-5-1-bn-unlisted-india-portfolio/",
+        "published": "Mon, 14 Dec 2026 14:17:57 +0000"
+      },
+      {
+        "title": "How AnduraX Is Building A Logistics Network Between Earth And Space",
+        "summary": "Space has long been a testing ground for scientific experiments. Now, companies are eyeing it as the next frontier of…",
+        "source": "Inc42",
+        "link": "https://inc42.com/startups/how-andurax-is-building-a-logistics-network-between-earth-and-space/",
+        "published": "Mon, 14 Dec 2026 14:16:52 +0000"
+      },
+      {
+        "title": "[Update] Kotak Mahindra Bank Restores Services After Suspicious Cloud Activity",
+        "summary": "Update | December 14, 2026, 19:44 IST Kotak Mahindra Bank said it has restored all affected banking services, including UPI,…",
+        "source": "Inc42",
+        "link": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
+        "published": "Mon, 14 Dec 2026 14:13:33 +0000"
+      }
+    ],
+    "Global Macro & Central Banks": [
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "source": "Federal Reserve",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT"
+      },
+      {
+        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "source": "Federal Reserve",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+        "published": "Thu, 10 Dec 2026 16:45:00 GMT"
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "summary": "Federal Reserve issues FOMC statement",
+        "source": "Federal Reserve",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT"
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "source": "Federal Reserve",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT"
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+        "source": "Federal Reserve",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT"
+      },
+      {
+        "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+        "summary": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+        "source": "ECB",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "published": "Mon, 14 Dec 2026 16:00:00 +0100"
+      },
+      {
+        "title": "Frank Elderson: Interview with Milano Finanza",
+        "summary": "Frank Elderson: Interview with Milano Finanza",
+        "source": "ECB",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+        "published": "Thu, 10 Dec 2026 08:00:00 +0100"
+      },
+      {
+        "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "summary": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "source": "ECB",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+        "published": "Wed, 09 Dec 2026 18:30:00 +0100"
+      },
+      {
+        "title": "Philip R. Lane: Interview with Le Monde",
+        "summary": "Philip R. Lane: Interview with Le Monde",
+        "source": "ECB",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+        "published": "Tue, 08 Dec 2026 08:30:00 +0100"
+      },
+      {
+        "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+        "summary": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+        "source": "ECB",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+        "published": "Fri, 04 Dec 2026 14:00:00 +0100"
+      },
+      {
+        "title": "When a tariff announcement is  not a trade shock: evidence  from FX trading around the  “Liberation Day”",
+        "summary": "We use event study methodologies to study how trading volumes across currency pairs responded to the 2 April 2025 “Liberation Day” announcement and whether the differences in trading patterns can tell us about the nature of the shock.",
+        "source": "BIS Papers",
+        "link": "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day",
+        "published": "2026-12-14T00:00:00Z"
+      },
+      {
+        "title": "AI misalignment and the limits of market discipline",
+        "summary": "We develop a general equilibrium model of misalignment between human and artificial intelligence (AI) objectives.",
+        "source": "BIS Papers",
+        "link": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
+        "published": "2026-12-11T00:00:00Z"
+      },
+      {
+        "title": "The term structure of dollar funding",
+        "summary": "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from covered interest parity (CIP). We document that this premium has a term structure: it rises with the maturity of the swap on average, and the ",
+        "source": "BIS Papers",
+        "link": "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding",
+        "published": "2026-12-04T00:00:00Z"
+      },
+      {
+        "title": "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+        "summary": "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk tightens intermediaries’ leverage constraints.",
+        "source": "BIS Papers",
+        "link": "https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet",
+        "published": "2026-12-02T00:00:00Z"
+      },
+      {
+        "title": "A global long-run quarterly GDP database: sources, construction and validation",
+        "summary": "This paper assembles a long-run database of seasonally adjusted quarterly real GDP growth for 148 economies, comprising 21,944 observations over 1947Q2–2026Q3. National accounts provide the principal source, supplemented by international releases and academic reconstructions with documented quarterl",
+        "source": "BIS Papers",
+        "link": "https://www.bis.org/publications/working-paper-1402-global-long-run-quarterly-gdp-database-sources-construction-and-validation",
+        "published": "2026-12-01T00:00:00Z"
+      },
+      {
+        "title": "Warren Buffett Was No Capitalist Saint",
+        "summary": "The “sage of Omaha” may have been a decent man in his personal life, but was he really an example of capitalism at its best? From sugary drinks and cheap burgers to fossil fuels, many of his most famous investments were in businesses whose profits came at the expense of consumers and taxpayers.",
+        "source": "Project Syndicate",
+        "link": "https://www.project-syndicate.org/commentary/warren-buffett-fortune-was-subsidized-by-american-taxpayers-and-consumers-by-christopher-marquis-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+        "published": "Mon, 14 Dec 2026 14:54:40 GMT"
+      },
+      {
+        "title": "Israel After Netanyahu",
+        "summary": "Prime Minister Gadi Eisenkot made a calculated concession to form his government, and will likely oversee improvements in Israel’s approach to key issues. But he is no supporter of the two-state solution—not because he rejects Palestinian self-determination, but because he knows that past visions fo",
+        "source": "Project Syndicate",
+        "link": "https://www.project-syndicate.org/commentary/israel-likely-trajectory-under-new-eisenkot-government-by-shlomo-ben-ami-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+        "published": "Mon, 14 Dec 2026 14:03:39 GMT"
+      },
+      {
+        "title": "From Data to Meaning in the AI Age",
+        "summary": "There is no denying that as large language models have been fed more data, they have uncovered just how much statistical regularity there is in human discourse. And yet, the challenge of extracting or assigning credible and compelling meaning to such information remains as difficult as ever.",
+        "source": "Project Syndicate",
+        "link": "https://www.project-syndicate.org/magazine/human-meaning-making-in-ai-age-by-william-h-janeway-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+        "published": "Mon, 14 Dec 2026 02:05:00 GMT"
+      },
+      {
+        "title": "Will AI Vindicate Karl Marx?",
+        "summary": "Now that we are hurtling toward a future in which AI and robotics could eliminate most work and cause massive permanent unemployment, Karl Marx’s basic argument about how capitalism will end seems newly relevant. Fortunately, it also unwittingly points to solutions that could spare us from too much ",
+        "source": "Project Syndicate",
+        "link": "https://www.project-syndicate.org/magazine/will-ai-prove-marx-right-underconsumption-underclass-revolt-by-nouriel-roubini-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+        "published": "Mon, 14 Dec 2026 02:05:00 GMT"
+      },
+      {
+        "title": "The Year in Populism",
+        "summary": "Although the far right has continued to peel off support from mainstream parties in some countries, 2026 also featured winning counter-strategies, with politicians who seemed to have no chance to beat populist incumbents ultimately prevailing. What might be learned from these success stories?",
+        "source": "Project Syndicate",
+        "link": "https://www.project-syndicate.org/magazine/2026-learning-from-successful-anti-populist-strategies-by-jan-werner-mueller-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+        "published": "Mon, 14 Dec 2026 02:05:00 GMT"
+      }
+    ],
+    "Global Markets & Business": [
+      {
+        "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+        "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+        "source": "BBC Business",
+        "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 15:57:33 GMT"
+      },
+      {
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+        "source": "BBC Business",
+        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 12:31:22 GMT"
+      },
+      {
+        "title": "Trade wars, real wars and the economics of the G20",
+        "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+        "source": "BBC Business",
+        "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 15:44:55 GMT"
+      },
+      {
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+        "source": "BBC Business",
+        "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 12:53:07 GMT"
+      },
+      {
+        "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+        "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+        "source": "BBC Business",
+        "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 00:03:30 GMT"
+      },
+      {
+        "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+        "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+        "source": "CNBC",
+        "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+        "published": "Mon, 14 Dec 2026 15:30:36 GMT"
+      },
+      {
+        "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+        "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+        "source": "CNBC",
+        "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+        "published": "Mon, 14 Dec 2026 14:35:08 GMT"
+      },
+      {
+        "title": "AI is changing how shoppers find gifts this holiday season",
+        "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+        "source": "CNBC",
+        "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+        "published": "Sun, 13 Dec 2026 13:00:01 GMT"
+      },
+      {
+        "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+        "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+        "source": "CNBC",
+        "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+        "published": "Sat, 12 Dec 2026 12:00:01 GMT"
+      },
+      {
+        "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+        "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+        "source": "CNBC",
+        "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+        "published": "Sat, 12 Dec 2026 12:00:01 GMT"
+      },
+      {
+        "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+        "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
+        "source": "MarketWatch",
+        "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 15:39:00 GMT"
+      },
+      {
+        "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+        "summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
+        "source": "MarketWatch",
+        "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+        "summary": "Shares of Bristol-Myers Squibb and Johnson & Johnson were down on Monday morning.",
+        "source": "MarketWatch",
+        "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
+        "summary": "‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
+        "source": "MarketWatch",
+        "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 14:55:00 GMT"
+      },
+      {
+        "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+        "summary": "The Nasdaq-100 has done this before — and it meant a selloff each time.",
+        "source": "MarketWatch",
+        "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+        "published": "Mon, 14 Dec 2026 14:38:00 GMT"
+      },
+      {
+        "title": "Wawa, Speedway, and 4 other gas chains accused of using AI to raise prices by up to 19 cents a gallon",
+        "summary": "A proposed class action says Kalibrate’s software let rival stations stop undercutting each other. Kalibrate calls the claims “a fundamental misunderstanding.”",
+        "source": "Fortune",
+        "link": "https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/",
+        "published": "Sun, 13 Dec 2026 18:40:38 +0000"
+      },
+      {
+        "title": "China spent as much as $5 trillion in recent years to give its companies a competitive edge amid a global industrial policy ‘arms race,’ study says",
+        "summary": "CSIS looked at seven other economies and found that the U.S. spent the second-most over the 2019–24 span, about $989.6 billion.",
+        "source": "Fortune",
+        "link": "https://fortune.com/2026/12/13/china-subsidies-state-support-5-trillion-competitive-edge-industrial-policy-arms-race/",
+        "published": "Sun, 13 Dec 2026 19:51:48 +0000"
+      },
+      {
+        "title": "The destruction of a Serbian explosives plant leaves U.S. and European military supply chains more vulnerable as Russia’s hybrid warfare gets bolder",
+        "summary": "The defense ministry hasn’t ruled out sabotage, and another blast at a separate Serbian arms plant on Saturday left many doubting they were just a coincidence.",
+        "source": "Fortune",
+        "link": "https://fortune.com/2026/12/13/us-european-military-supply-chains-defense-industrial-base-serbia-explosives-plant-russia-sobotage-hybrid-war/",
+        "published": "Sun, 13 Dec 2026 17:30:33 +0000"
+      },
+      {
+        "title": "China summons GM after CEO Mary Barra backs a U.S. car ban, leaving the automaker caught between Washington and Beijing",
+        "summary": "Beijing’s warning comes days after the House passed a bill to bar Chinese vehicles through 2042, even as GM relies on China as an export hub.",
+        "source": "Fortune",
+        "link": "https://fortune.com/2026/12/14/china-summons-gm-mary-barra-us-chinese-car-ban/",
+        "published": "Mon, 14 Dec 2026 14:28:10 +0000"
+      },
+      {
+        "title": "Gen Z’s budget festival Breakaway drew 400,000 fans and is valued in the hundreds of millions. Now it’s building a label, studio, and brand business",
+        "summary": "The live music company named former CAA executive Piper Heitzler chief revenue officer as it looks to make money from its young audience year-round, not just on festival weekends.",
+        "source": "Fortune",
+        "link": "https://fortune.com/2026/12/14/gen-z-budget-festival-breakaway-drew-400000-fans-valued-in-hundreds-of-millions-building-label-studio-brand-business/",
+        "published": "Mon, 14 Dec 2026 14:30:00 +0000"
+      },
+      {
+        "title": "Kristen Welker on prepping for ‘Meet the Press’, exhilarating interviews – and grilling Trump",
+        "summary": "‘Common Ground’ series, pairing Democrats and Republicans, has become important franchise for NBC After more than three years as moderator of television’s longest-running show, NBC’s Meet the Press, Kristen Welker has developed a reputation among the US’s top lawmakers for difficult questions and ex",
+        "source": "Guardian Business",
+        "link": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
+        "published": "Mon, 14 Dec 2026 11:00:21 GMT"
+      },
+      {
+        "title": "Is the US economy struggling or booming? Depends on your subway stop",
+        "summary": "In cities such as New York and Philadelphia, you can map the extremes of the ‘K-shaped’ economy street by street Want to see a booming economy? Visit New York City or Philadelphia. Want to see an economy in trouble? Visit the very same cities. In New York, vacancies on Madison Avenue are at a  20-ye",
+        "source": "Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+        "published": "Sun, 13 Dec 2026 12:00:05 GMT"
+      },
+      {
+        "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+        "summary": "Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister. The US House of Repr",
+        "source": "Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "published": "Fri, 11 Dec 2026 10:10:35 GMT"
+      },
+      {
+        "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+        "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9% Th",
+        "source": "Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+        "published": "Thu, 10 Dec 2026 22:02:47 GMT"
+      },
+      {
+        "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+        "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in ",
+        "source": "Guardian Business",
+        "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "published": "Wed, 09 Dec 2026 22:49:18 GMT"
+      },
+      {
+        "title": "Exclusive: Trump influencer Alex Bruesewitz warns GOP: You flunked social media during midterms",
+        "summary": "Alex Bruesewitz , one of the best-known and most influential online Trumpworld voices, has a wake-up call for the GOP: He's releasing data showing Democrats dominated social media during midterms, and tells me his party needs radical change for 2028. \"The Republican Party has a habit of recruiting c",
+        "source": "Axios",
+        "link": "https://www.axios.com/2026/12/14/exclusive-trump-influencer-alex-bruesewitz-warns-gop-you-flunked-social-media-during-midterms",
+        "published": "Mon, 14 Dec 2026 11:22:59 +0000"
+      },
+      {
+        "title": "Vance's holiday charm offensive has an eye on 2028",
+        "summary": "Vice President  Vance  is spending the holiday season entertaining some of the most influential figures in Republican politics — from big donors to GOP insiders to prominent Jewish Republicans. Why it matters:  Gatherings at the Naval Observatory, the vice president's official residence, show how Va",
+        "source": "Axios",
+        "link": "https://www.axios.com/2026/12/14/vances-holiday-charm-offensive-has-an-eye-on-2028",
+        "published": "Mon, 14 Dec 2026 10:30:04 +0000"
+      },
+      {
+        "title": "Scoop: House Dems hit with early pressure for AI crackdown",
+        "summary": "An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them to impose a freeze on  AI development , Axios has learned.  Why it matters:  Democrats embraced a populist message on AI in the midterms. Now the  Guardrails Alliance  is turning that",
+        "source": "Axios",
+        "link": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
+        "published": "Mon, 14 Dec 2026 10:00:04 +0000"
+      },
+      {
+        "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+        "summary": "The U.S. government's  involvement  in OpenAI and Anthropic's encryption discoveries delayed the companies' ability to brief the industry on their findings by roughly six weeks, according to a person familiar with the discussions. The government took its time understanding the discoveries before act",
+        "source": "Axios",
+        "link": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+        "published": "Mon, 14 Dec 2026 10:00:04 +0000"
+      },
+      {
+        "title": "White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case",
+        "summary": "The White House counsel's office couldn't verify an explosive multimillion-dollar pay-for-play allegation that pitted two of President Trump's advisers against one another, Axios has learned. Why it matters:  The finding is a win for Trump's former acting intelligence director Ric Grenell, who was a",
+        "source": "Axios",
+        "link": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
+        "published": "Mon, 14 Dec 2026 02:05:29 +0000"
+      },
+      {
+        "title": "'Project Vellum': Inside Meta's effort to train AI on millions of books — without paying the authors",
+        "summary": "Newly unsealed documents reveal details of Meta's secretive book-scanning project, \"Project Vellum.\"",
+        "source": "Business Insider",
+        "link": "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12",
+        "published": "2026-12-14T15:32:02Z"
+      },
+      {
+        "title": "After 60 cruises, there are 4 rooms I always avoid booking and 4 I totally swear by",
+        "summary": "As a seasoned cruiser, I suggest avoiding guarantee staterooms and cabins by the front of ship and booking the best cruise rooms, like midship ones.",
+        "source": "Business Insider",
+        "link": "https://www.businessinsider.com/best-cruise-rooms-to-book-worst-cabins-avoid-frequent-cruiser-2026-12",
+        "published": "2026-12-14T14:36:38Z"
+      },
+      {
+        "title": "I got breast cancer at 29. I turned to social media to feel less alone and to try to offset the financial burden.",
+        "summary": "Stephanie Villaronga is balancing breast cancer treatment, motherhood, and teaching while struggling with the financial toll of unpaid leave.",
+        "source": "Business Insider",
+        "link": "https://www.businessinsider.com/teacher-breast-cancer-treatment-cant-afford-medical-leave-2026-12",
+        "published": "2026-12-14T14:10:01Z"
+      },
+      {
+        "title": "The glamorous life of Alva Vanderbilt Belmont, the millionaire socialite whose life inspired HBO's 'The Gilded Age'",
+        "summary": "Alva Vanderbilt Belmont was a prominent Gilded Age socialite who married a railroad heir. Later in life, she became a women's suffrage activist.",
+        "source": "Business Insider",
+        "link": "https://www.businessinsider.com/the-gilded-age-millionaire-socialite-alva-belmont-2025-7",
+        "published": "2026-12-14T13:55:01Z"
+      },
+      {
+        "title": "Dario Amodei talks to his horse. He's not the first CEO to seek advice from a pet.",
+        "summary": "Dario Amodei talks to his horse, but he's not alone in loving his pets. \"It sounds crazy, but it's surprisingly effective,\" he said.",
+        "source": "Business Insider",
+        "link": "https://www.businessinsider.com/dario-amodei-horse-pets-advice-tech-bosses-ceos-jensen-huang-2026-12",
+        "published": "2026-12-14T13:45:56Z"
+      }
+    ],
+    "Strategy & Deep Analysis": [
+      {
+        "title": "US Stocks Trim Gains Ahead of Oracle Results: Markets Wrap",
+        "summary": "US stocks pared gains as investors braced for Oracle Corp.’s earnings after the close and more inflation data this week.",
+        "source": "Bloomberg",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+        "published": "Sun, 13 Dec 2026 22:06:20 GMT"
+      },
+      {
+        "title": "Saudis Ink Final Step Toward Massive F-35 Contract With Lockheed",
+        "summary": "Saudi Arabia and the US have agreed on the kingdom’s purchase of up to 48 F-35 jets and to begin talks with Lockheed Martin Corp for a signed contract worth as much as $24.3 billion for the first-time sale, according to three people familiar with the situation.",
+        "source": "Bloomberg",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-ink-final-step-toward-massive-f-35-contract-with-lockheed",
+        "published": "Mon, 14 Dec 2026 15:53:29 GMT"
+      },
+      {
+        "title": "Zimbabwe Pays a Further $20 Million in Farm Seizure Compensation",
+        "summary": "Zimbabwe paid foreign governments a $20 million installment in farm seizure compensation last month, said Finance Minister Mthuli Ncube, taking the total paid out so far to $60 million.",
+        "source": "Bloomberg",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/zimbabwe-pays-a-further-20-million-in-farm-seizure-compensation",
+        "published": "Mon, 14 Dec 2026 15:48:14 GMT"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 14",
+        "summary": "Oil edged up from a four-month low as traders step back from the market ahead of year-end, while continued attacks in the Strait of Hormuz add to uncertainty over the size of a projected oversupply.",
+        "source": "Bloomberg",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
+        "published": "Sun, 13 Dec 2026 23:02:04 GMT"
+      },
+      {
+        "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
+        "summary": "The Canadian dollar weakened to its lowest level in 21 months against the US dollar after the country’s inflation decelerated, adding more pressure on the currency.",
+        "source": "Bloomberg",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-dollar-faces-further-weakness-after-cooling-inflation",
+        "published": "Mon, 14 Dec 2026 15:47:54 GMT"
+      },
+      {
+        "title": "Chip-backed AI debt deals surpass $200bn",
+        "summary": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+        "source": "Financial Times",
+        "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+        "published": "Mon, 14 Dec 2026 09:24:54 GMT"
+      },
+      {
+        "title": "Hyperscaler valuations are not OK",
+        "summary": "The depreciation illusion that suppresses big-tech’s PE ratios",
+        "source": "Financial Times",
+        "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
+        "published": "Mon, 14 Dec 2026 06:00:10 GMT"
+      },
+      {
+        "title": "Trump to address world leaders at G20 in Miami",
+        "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
+        "source": "Financial Times",
+        "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+        "published": "Mon, 14 Dec 2026 15:34:53 GMT"
+      },
+      {
+        "title": "China keeps disappointing even the pessimists",
+        "summary": "The world’s worst-performing major stock market reveals a lot about the country’s problems",
+        "source": "Financial Times",
+        "link": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+        "published": "Mon, 14 Dec 2026 05:00:19 GMT"
+      },
+      {
+        "title": "How Eisenkot can turn the page on Israel’s Netanyahu era",
+        "summary": "Progress on peace with the Palestinians cannot be put into the ‘too difficult’ basket",
+        "source": "Financial Times",
+        "link": "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
+        "published": "Mon, 14 Dec 2026 12:59:41 GMT"
+      },
+      {
+        "title": "European banks lack continental scale. Can they bulk up?",
+        "summary": "Consolidation is happening, but only country by country",
+        "source": "The Economist",
+        "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+        "published": "Sun, 13 Dec 2026 11:27:47 +0000"
+      },
+      {
+        "title": "War or no war, Abu Dhabi wants to be the capital of capital",
+        "summary": "Its annual financial shindig was a show of ambition",
+        "source": "The Economist",
+        "link": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+        "published": "Thu, 10 Dec 2026 10:10:45 +0000"
+      },
+      {
+        "title": "A research-fraud scandal rattles economics",
+        "summary": "It suggests economists are too often blinded by their love of natural experiments",
+        "source": "The Economist",
+        "link": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
+        "published": "Thu, 10 Dec 2026 10:10:30 +0000"
+      },
+      {
+        "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+        "summary": "China may not be the only risky source of strategic metals",
+        "source": "The Economist",
+        "link": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+        "published": "Wed, 09 Dec 2026 22:23:54 +0000"
+      },
+      {
+        "title": "Is Bitcoin dead, for real this time?",
+        "summary": "A cryptography breakthrough would be the final nail in the coffin",
+        "source": "The Economist",
+        "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+        "published": "Tue, 08 Dec 2026 19:02:14 +0000"
+      },
+      {
+        "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+        "summary": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
+        "source": "Wall Street Journal",
+        "link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
+        "published": "Mon, 27 Jan 2025 14:26:00 -0500"
+      },
+      {
+        "title": "Comex Gold, Silver Settle Lower",
+        "summary": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+        "source": "Wall Street Journal",
+        "link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+        "published": "Mon, 27 Jan 2025 14:01:00 -0500"
+      },
+      {
+        "title": "DeepSeek Won't Sink U.S. AI Titans",
+        "summary": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
+        "source": "Wall Street Journal",
+        "link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
+        "published": "Mon, 27 Jan 2025 13:12:00 -0500"
+      },
+      {
+        "title": "Financial Services Roundup: Market Talk",
+        "summary": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
+        "source": "Wall Street Journal",
+        "link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
+        "published": "Mon, 27 Jan 2025 12:27:00 -0500"
+      },
+      {
+        "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+        "summary": "Arabica coffee prices hit a record level, as traders digested the withdrawal of President Trump’s threats to impose tariffs and economic sanctions on Colombia.",
+        "source": "Wall Street Journal",
+        "link": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main",
+        "published": "Mon, 27 Jan 2025 12:20:00 -0500"
+      },
+      {
+        "title": "What Principal's outage has disrupted so far, from 401(k) access to pension checks",
+        "summary": "Principal Financial Group's outage has led to employer blackout notices, a proposed class action and open questions about customer data",
+        "source": "Quartz",
+        "link": "https://qz.com/what-principal-outage-has-disrupted-so-far-from-401-k-access-to-pension-checks",
+        "published": "Mon, 14 Dec 2026 15:51:01 GMT"
+      },
+      {
+        "title": "Earlier Meta outages, from the 2019 day-long failure to the 2025 WhatsApp glitch",
+        "summary": "Meta's earlier outages differed in length, cause and reach, from a day-long 2019 failure to a 2021 backbone error that lasted nearly six hours",
+        "source": "Quartz",
+        "link": "https://qz.com/earlier-meta-outages-from-the-2019-day-long-failure-to-the-2021-six-hour-blackout",
+        "published": "Mon, 14 Dec 2026 15:50:50 GMT"
+      },
+      {
+        "title": "Chinese-speaking hackers use AI tool to breach at least 80 U.S. government sites in hours",
+        "summary": "Infrawatch says the actor took full system control of 31 servers and failed in attempts on at least 1,386 U.S. military servers",
+        "source": "Quartz",
+        "link": "https://qz.com/chinese-speaking-hackers-ai-tool-80-government-sites-121426",
+        "published": "Mon, 14 Dec 2026 15:50:29 GMT"
+      },
+      {
+        "title": "Tornado watch vs. warning vs. emergency, and how to shelter and get alerts",
+        "summary": "Tornado watches, warnings and emergencies call for different responses, from making a shelter plan early to setting up alerts that wake sleepers",
+        "source": "Quartz",
+        "link": "https://qz.com/tornado-watch-vs-warning-vs-emergency",
+        "published": "Mon, 14 Dec 2026 15:21:05 GMT"
+      },
+      {
+        "title": "What you need to know about decoys that trip up attackers, from canary tokens to AI agents",
+        "summary": "Decoys act as tripwires that alert defenders and slow intruders, and Tracebit's tests show how they are being aimed at AI agents",
+        "source": "Quartz",
+        "link": "https://qz.com/things-to-know-decoys-that-trip-up-cyberattackers",
+        "published": "Mon, 14 Dec 2026 15:10:52 GMT"
+      }
+    ]
+  }
+}
